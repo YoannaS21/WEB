@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>Запиши се | Художествена гимнастика</title>
+</head>
+<body>
+    <header>
+        <h1>Потопи се в света на художествената гимнастика:</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="about.html">За спорта</a></li>
+                <li><a href="timeline.html">Хронология</a></li>
+                <li><a href="data.html">Статистика</a></li>
+                <li><a href="contact.html">Запиши се</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Заявление за пробен урок:</h2>
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Данни на кандидата</legend>
+
+                    <p>
+                        <label for="childName">Име на детето:</label><br>
+                        <input type="text" id="childName" name="childName" required>
+                    </p>
+
+                    <p>
+                        <label for="parentEmail">Имейл на родител:</label><br>
+                        <input type="email" id="parentEmail" name="parentEmail" required>
+                    </p>
+
+                    <p>
+                        <label for="birthDate">Дата на раждане на детето:</label><br>
+                        <input type="date" id="birthDate" name="birthDate">
+                    </p>
+
+                    <p>
+                        <label for="experience">Колко години е тренирало детето (ако е тренирало):</label><br>
+                        <input type="number" id="experience" name="experience" min="0" max="15">
+                    </p>
+
+                    <p>Желаете ли индивидуална тренировка?</p>
+                    <p>
+                        <input type="checkbox" id="personal" name="personal" value="yes">
+                        <label for="personal">Да, търся личен треньор</label>
+                    </p>
+
+                    <p>
+                        <label for="city">Град:</label><br>
+                        <select id="city" name="city">
+                            <option value="sofia">София</option>
+                            <option value="plovdiv">Пловдив</option>
+                            <option value="varna">Варна</option>
+                            <option value="burgas">Бургас</option>
+                            <option value="burgas">Кюстендил</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="comments">Допълнителни въпроси:</label><br>
+                        <textarea id="comments" name="comments" rows="4" cols="50"></textarea>
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Изпрати запитване">
+                    </p>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Проект по Уеб технологии.</p>
+    </footer>
+</body>
+</html>
